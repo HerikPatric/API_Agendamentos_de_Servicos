@@ -1,0 +1,4 @@
+# Datasource é provido automaticamente pelo Testcontainers via @ServiceConnection.
+spring:
+  flyway:
+    enabled: true
